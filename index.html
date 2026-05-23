@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>GitHub Profile Analyzer</h1>
+
+    <div id="search">
+        <input type="text" id="username" placeholder="Enter GitHub username">
+        <button id="search-btn">Search</button>
+    </div>
+
+    <div id="profile" class="hidden">
+        <img id="avatar" src="" alt="avatar">
+        <h2 id="name"></h2>
+        <p id="bio"></p>
+        <p>Followers: <span id="followers"></span></p>
+        <p>Public Repos: <span id="repos"></span></p>
+    </div>
+
+    <ul id="repo-list"></ul>
+
+    <script src="app.js"></script>
+</body>
+</html>
