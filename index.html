@@ -4,25 +4,37 @@
     <meta charset="UTF-8">
     <title>GitHub Analyzer</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-    <h1>GitHub Profile Analyzer</h1>
+    <div class="min-h-screen bg-gray-950 text-gray-200 flex flex-col items-center px-4 py-16">
+    
+    <h1 class="text-3xl font-bold text-white mb-10">GitHub Profile Analyzer</h1>
 
-    <div id="search">
-        <input type="text" id="username" placeholder="Enter GitHub username">
-        <button id="search-btn">Search</button>
+    <div class="flex gap-3 w-full max-w-xl mb-10">
+        <input type="text" id="username" placeholder="Enter GitHub username"
+            class="flex-1 bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-gray-500">
+        <button id="search-btn"
+            class="bg-gray-700 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition">
+            Search
+        </button>
     </div>
 
-    <div id="profile" class="hidden">
-        <img id="avatar" src="" alt="avatar">
-        <h2 id="name"></h2>
-        <p id="bio"></p>
-        <p>Followers: <span id="followers"></span></p>
-        <p>Public Repos: <span id="repos"></span></p>
+    <div id="profile" class="hidden items-center gap-3 mb-10 text-center flex-col">
+        <img id="avatar" src="" alt="avatar" class="w-24 h-24 rounded-full border-2 border-gray-600">
+        <h2 id="name" class="text-xl font-semibold text-white"></h2>
+        <p id="bio" class="text-gray-400 text-sm max-w-md"></p>
+        <div class="flex gap-6 mt-2 text-sm text-gray-400">
+            <span>Followers: <span id="followers" class="text-white font-medium"></span></span>
+            <span>Repos: <span id="repos" class="text-white font-medium"></span></span>
+        </div>
     </div>
 
-    <ul id="repo-list"></ul>
+    <ul id="repo-list" class="w-full max-w-xl space-y-3"></ul>
 
-    <script src="app.js"></script>
+</div>
+
+<script src="app.js"></script>
+    
 </body>
 </html>

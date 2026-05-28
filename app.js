@@ -14,7 +14,9 @@ document.getElementById('name').textContent = data.name || data.login
 document.getElementById('bio').textContent = data.bio || 'No bio available'
 document.getElementById('followers').textContent = data.followers
 document.getElementById('repos').textContent = data.public_repos
-document.getElementById('profile').classList.remove('hidden')
+const profile = document.getElementById('profile')
+profile.classList.remove('hidden')
+profile.classList.add('flex')
 const repoResponse = await fetch(`https://api.github.com/users/${username}/repos?sort=stars&per_page=5`)
 const repos = await repoResponse.json()
 
